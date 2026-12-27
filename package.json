@@ -1,6 +1,6 @@
 {
   "name": "async-reactivity-vue",
-  "version": "2.0.7",
+  "version": "2.0.8",
   "description": "",
   "main": "lib/index.js",
   "types": "types/index.d.ts",
@@ -22,12 +22,16 @@
   },
   "author": "Donatas Lučiūnas",
   "license": "ISC",
+  "peerDependencies": {
+    "@vue/reactivity": "^3.5.0",
+    "async-reactivity": "^2.3.1"
+  },
   "devDependencies": {
     "@types/mocha": "^10.0.10",
-    "@types/node": "^24.11.0",
-    "@vue/reactivity": "^3.5.29",
-    "async-reactivity": "^2.0.27",
-    "mocha": "^11.7.5",
-    "typescript": "^5.9.3"
+    "@types/node": "^24.19.5",
+    "@vue/reactivity": "^3.5.48",
+    "async-reactivity": "^2.3.1",
+    "mocha": "^12.0.3",
+    "typescript": "^7.1.2"
   }
 }
